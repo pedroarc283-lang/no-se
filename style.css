@@ -1,0 +1,30 @@
+body {
+    font-family: Arial,  sans-serif; /* Familia de fuentes */
+    font-size: 11px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #f0f0f0; /* El color del fondo de la página web */
+    color: #333333; /* El color del texto*/ 
+}
+h1 {
+    color: #00a800; /* El color de la cabecera */
+    font-size: 24px; /* El tamaño de la fuente de la cabecera */
+    font-family: Georgia, serif; /* La familia tipográfica utilizada en la cabecera */
+}
+
+p {
+    color: #1310a3; /* El color del texto de los párrafos */
+    font-size: 14px; /* El tamaño de la fuente de los párrafos */
+    line-height: 1.5; /* La altura de línea de los párrafos */
+    margin-bottom: 15px; /* El margen inferior de los párrafos */
+}
+
+h2 {
+    color: #e48e0d; /* El color de la cabecera */
+    font-size: 20px; /* El tamaño de la fuente de la cabecera */
+    font-family: Georgia, serif; /* La familia tipográfica utilizada en la cabecera */
+}
+
+ul {
+    list-style-type: disc; /* Tipo de viñeta */
+    margin-left: 40px; /* Margen izquierdo */
+    padding-left: 30px; /* Relleno izquierdo */
+}
